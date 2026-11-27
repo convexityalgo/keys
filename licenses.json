@@ -19,6 +19,11 @@
       "name": "gav",
       "hash": "42fe193011c0fbbf06fc946de84c6d5948a7acc14193830a25af21fee23c163c",
       "active": true
+    },
+    {
+      "name": "text",
+      "hash": "083e00731744476c303a6408835fae174409b072b3c6f00aec8c977841c3f855",
+      "active": true
     }
   ]
 }
