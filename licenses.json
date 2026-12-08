@@ -19,11 +19,6 @@
       "name": "gav",
       "hash": "42fe193011c0fbbf06fc946de84c6d5948a7acc14193830a25af21fee23c163c",
       "active": true
-    },
-    {
-      "name": "yaz",
-      "hash": "780fa838c2fcf607f5e06508b4111dd4a4dc54bc35d61e25ef28394597b7881b",
-      "active": false
     }
   ]
 }
